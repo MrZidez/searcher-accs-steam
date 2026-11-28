@@ -29,9 +29,9 @@ __version__ = "1.5.2"
 
 CURRENT_VERSION = __version__
 RAW_URL = (
-    "https://raw.githubusercontent.com/mz-seller-funpay/"
-    "dfiuh48unfasdimnf78934hnfsdfg4i9m/refs/heads/main/"
-    "cse4uymth98e7yehx97e4x90gs%2Cdrlhng580w7"
+    "https://raw.githubusercontent.com/MrZidez/"
+    "searcher-accs-steam/refs/heads/main/"
+    "database"
 )
 VERSION_URL = (
     "https://raw.githubusercontent.com/mz-seller-funpay/"
