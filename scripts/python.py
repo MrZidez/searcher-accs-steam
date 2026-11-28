@@ -34,9 +34,9 @@ RAW_URL = (
     "database"
 )
 VERSION_URL = (
-    "https://raw.githubusercontent.com/mz-seller-funpay/"
-    "dfiuh48unfasdimnf78934hnfsdfg4i9m/refs/heads/main/"
-    "dUHBIy7bversiond4fonewui"
+    "https://raw.githubusercontent.com/MrZidez/"
+    "searcher-accs-steam/refs/heads/main/"
+    "ver"
 )
 SCRIPT_URL = (
     "https://raw.githubusercontent.com/MrZidez/"
