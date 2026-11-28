@@ -39,9 +39,9 @@ VERSION_URL = (
     "dUHBIy7bversiond4fonewui"
 )
 SCRIPT_URL = (
-    "https://raw.githubusercontent.com/mz-seller-funpay/"
-    "dfiuh48unfasdimnf78934hnfsdfg4i9m/refs/heads/main/"
-    "sjdddassdlSCRIPTSlsdunh298ndsaaa/python.py"
+    "https://raw.githubusercontent.com/MrZidez/"
+    "searcher-accs-steam/refs/heads/main/"
+    "scripts/python.py"
 )
 SYNONYMS_URL = (
     https://raw.githubusercontent.com/MrZidez/"
