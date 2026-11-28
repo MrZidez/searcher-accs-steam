@@ -1,12 +1,10 @@
 #!/usr/bin/env bash
-# Поиск аккаунтов Steam — by MisterZidez
-# Python-порт (linux) v1.5.2
 
 set -uo pipefail
 
 CURRENT_VERSION="1.5.2"
 RAW_URL="https://raw.githubusercontent.com/MrZidez/searcher-accs-steam/refs/heads/main/database"
-VERSION_URL="https://raw.githubusercontent.com/mz-seller-funpay/dfiuh48unfasdimnf78934hnfsdfg4i9m/refs/heads/main/dUHBIy7bversiond4fonewui"
+VERSION_URL="https://raw.githubusercontent.com/MrZidez/searcher-accs-steam/refs/heads/main/ver"
 SCRIPT_URL="https://raw.githubusercontent.com/MrZidez/searcher-accs-steam/refs/heads/main/scripts/linux.sh"
 SYNONYMS_URL="https://raw.githubusercontent.com/MrZidez/searcher-accs-steam/refs/heads/main/synnonims"
 
