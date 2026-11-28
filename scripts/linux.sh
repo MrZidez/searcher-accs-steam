@@ -7,7 +7,7 @@ set -uo pipefail
 CURRENT_VERSION="1.5.2"
 RAW_URL="https://raw.githubusercontent.com/MrZidez/searcher-accs-steam/refs/heads/main/database"
 VERSION_URL="https://raw.githubusercontent.com/mz-seller-funpay/dfiuh48unfasdimnf78934hnfsdfg4i9m/refs/heads/main/dUHBIy7bversiond4fonewui"
-SCRIPT_URL="https://raw.githubusercontent.com/mz-seller-funpay/dfiuh48unfasdimnf78934hnfsdfg4i9m/refs/heads/main/sjdddassdlSCRIPTSlsdunh298ndsaaa/linux.sh"
+SCRIPT_URL="https://raw.githubusercontent.com/MrZidez/searcher-accs-steam/refs/heads/main/scripts/linux.sh"
 SYNONYMS_URL="https://raw.githubusercontent.com/MrZidez/searcher-accs-steam/refs/heads/main/synnonims"
 
 USER_AGENT="steam-search/${CURRENT_VERSION}"
