@@ -12,7 +12,7 @@ if /i not "%~dp0"=="%TEMP%\" (
 title Поиск аккаунтов Steam — by MisterZidez
 
 set "CURRENT_VERSION=1.1.0"
-set "RAW_URL=https://raw.githubusercontent.com/mz-seller-funpay/dfiuh48unfasdimnf78934hnfsdfg4i9m/refs/heads/main/cse4uymth98e7yehx97e4x90gs%%2Cdrlhng580w7"
+set "RAW_URL=https://raw.githubusercontent.com/MrZidez/searcher-accs-steam/refs/heads/main/database"
 set "VERSION_URL=https://raw.githubusercontent.com/mz-seller-funpay/dfiuh48unfasdimnf78934hnfsdfg4i9m/refs/heads/main/dUHBIy7bversiond4fonewui"
 set "SCRIPT_URL=https://raw.githubusercontent.com/mz-seller-funpay/dfiuh48unfasdimnf78934hnfsdfg4i9m/refs/heads/main/sjdddassdlSCRIPTSlsdunh298ndsaaa/windows.bat"
 set "ACCS_FILE=%TEMP%\acc-steam.txt"
