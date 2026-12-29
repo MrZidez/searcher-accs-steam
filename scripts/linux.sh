@@ -2,7 +2,7 @@
 
 set -uo pipefail
 
-CURRENT_VERSION="1.5.2"
+CURRENT_VERSION="1.5.3"
 RAW_URL="https://raw.githubusercontent.com/MrZidez/searcher-accs-steam/refs/heads/main/database"
 VERSION_URL="https://raw.githubusercontent.com/MrZidez/searcher-accs-steam/refs/heads/main/ver"
 SCRIPT_URL="https://raw.githubusercontent.com/MrZidez/searcher-accs-steam/refs/heads/main/scripts/linux.sh"
